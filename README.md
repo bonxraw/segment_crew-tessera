@@ -1,6 +1,6 @@
 # SegmentCrew
 
-\<h1 align="center">   \<img src="store.png" width="100%" alt="SegmentCrew"> \</h1>
+<h1 align="center">   \<img src="store.png" width="100%" alt="SegmentCrew"> \</h1>
 
 A clock screensaver for Tessera where tiny pixel workers rebuild the seven-segment digits every minute.
 
