@@ -1,6 +1,6 @@
 # SegmentCrew
 
-A clock screensaver for Tessera: a frog, a robot, a mole and a yeti rebuild the digits every minute.
+A clock screensaver where tiny workers rebuild the digits every minute.
 
 ## Setup
 Under **Screensaver**, choose **Add from plugins**, pick SegmentCrew and move it above **Clock**. A tap wakes the screen.
