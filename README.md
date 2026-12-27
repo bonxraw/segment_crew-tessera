@@ -10,7 +10,7 @@ A clock screensaver for Tessera where tiny pixel workers rebuild the seven-segme
 
    The resulting path should be:
 
-   `config/tessera-plugins/segment_crew/tessera-plugin.yaml`
+   `homeassistant/tessera-plugins/segment_crew/tessera-plugin.yaml`
 
    If the `tessera-plugins` directory does not exist in your Home Assistant configuration folder, create it first.
 
