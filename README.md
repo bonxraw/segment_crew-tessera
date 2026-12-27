@@ -1,5 +1,4 @@
 <h1 align="center">
-  # SegmentCrew
   <img src="store.png" width="100%" alt="SegmentCrew">
 </h1>
 A clock screensaver where tiny workers rebuild the digits every minute.
