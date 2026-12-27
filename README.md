@@ -1,6 +1,6 @@
-# SegmentCrew
+# SegmentCrew Tessera
 
-<h1 align="center">   \<img src="store.png" width="100%" alt="SegmentCrew"> \</h1>
+<h1 align="center"><img src="store.png" width="100%" alt="SegmentCrew"></h1>
 
 A clock screensaver for Tessera where tiny pixel workers rebuild the seven-segment digits every minute.
 
@@ -16,7 +16,7 @@ Built for the **Guition ESP32-S3-4848S040 (480 × 480)** running Tessera.
 
 ## Credits & License
 
-SegmentCrew is a port of the original [SegmentCrew](https://github.com/pcupit/SegmentCrew) project, adapted as a plugin for Tessera.
+SegmentCrew Tessera is a port of the original [SegmentCrew](https://github.com/pcupit/SegmentCrew) project, adapted as a plugin for Tessera.
 
 The original project was created by the SegmentCrew contributors and is licensed under the [MIT License](https://github.com/pcupit/SegmentCrew/blob/main/LICENSE).
 
