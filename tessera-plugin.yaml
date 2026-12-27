@@ -1,11 +1,12 @@
 id: segment_crew
-version: 0.3.2
+version: 0.2.0
 api: "0.33"
-icon: clock-digital
-maintainer: local
+icon: clock-outline
+maintainer: pcupit/bonx
 license: MIT
-stage: stable
-topics: [fun]
+stage: beta
+topics:
+- time
 boards: [guition]
 
 savers:
