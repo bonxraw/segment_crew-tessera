@@ -1,0 +1,9 @@
+{
+  "_meta": { "name": "English" },
+  "screen": {},
+  "app": {
+    "name": "SegmentCrew",
+    "summary": "A clock screensaver where tiny workers rebuild the digits every minute.",
+    "saver_name": "SegmentCrew"
+  }
+}

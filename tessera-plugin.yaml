@@ -1,0 +1,16 @@
+id: segment_crew
+version: 0.3.2
+api: "0.33"
+icon: clock-digital
+maintainer: local
+license: MIT
+stage: stable
+topics: [fun]
+boards: [guition]
+
+savers:
+  - id: clock
+    name: saver_name
+    step: own
+    when: always
+    memory: 1800

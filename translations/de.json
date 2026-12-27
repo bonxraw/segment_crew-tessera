@@ -1,0 +1,9 @@
+{
+  "_meta": { "name": "Deutsch" },
+  "screen": {},
+  "app": {
+    "name": "SegmentCrew",
+    "summary": "Uhr als Bildschirmschoner: Kleine Arbeiter bauen jede Minute die Ziffern um.",
+    "saver_name": "SegmentCrew"
+  }
+}
