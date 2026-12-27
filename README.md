@@ -4,6 +4,19 @@
 
 A clock screensaver for Tessera where tiny pixel workers rebuild the seven-segment digits every minute.
 
+## Installation
+
+1. Extract the ZIP archive and copy the `segment_crew` folder into `tessera-plugins/` in your Home Assistant configuration directory.
+
+   The resulting path should be:
+
+   `config/tessera-plugins/segment_crew/tessera-plugin.yaml`
+
+   If the `tessera-plugins` directory does not exist in your Home Assistant configuration folder, create it first.
+
+2. Open Tessera on your display and navigate to **Plugins → Add with a link → Test a folder**.
+3. Enter `segment_crew`, add the plugin and install it.
+
 ## Setup
 
 Under **Screensaver**, choose **Add from plugins**, select **SegmentCrew** and move it above **Clock**.
