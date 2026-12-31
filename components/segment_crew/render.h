@@ -16,10 +16,8 @@ constexpr uint16_t BACK = 0x0000, DARK = 0x10e4, GREEN = 0x3fee, INK = 0x0842, S
 
 struct Canvas {
   uint16_t *px;
-  int dx = 0;  // waagerechte Verschiebung
 
   void set(int x, int y, uint16_t c) {
-    x += dx;
     if (x >= 0 && x < W && y >= 0 && y < H) px[y * W + x] = c;
   }
   void rect(int x, int y, int w, int h, uint16_t c) {
@@ -162,9 +160,6 @@ inline void cargo(Canvas &out, const crew::Pose &p) {
   bar(out, v, 0, 0);
 }
 
-// Eine fuehrende "1" leuchtet nur rechts: dann 20 px nach links, damit die Zeit mittig wirkt
-inline int center_shift(Face f) { return f.digits[0] == scene::masks[1] ? -20 : 0; }
-
 // plan == nullptr: ruhende Uhr ohne Arbeiter
 inline void draw(uint16_t *pixels, Face face, bool dots, const crew::Plan *plan, int t, const char *clock,
                  const char *date) {
@@ -172,10 +167,6 @@ inline void draw(uint16_t *pixels, Face face, bool dots, const crew::Plan *plan,
   memset(pixels, 0, W * H * sizeof(uint16_t));
   text(out, 22, clock);
   text(out, 162, date);
-  // beim Wechsel (z. B. 09:59 -> 10:00) weich mitschieben
-  const int shift = plan ? crew::mix(center_shift(plan->before), center_shift(plan->after), crew::ramp(t, 9000, 11000))
-                         : center_shift(face);
-  out.dx = shift;
   for (int d = 0; d < 4; ++d)
     for (int i = 0; i < 7; ++i)
       if (face.digits[d] & (1 << i)) bar(out, scene::crewBars[i], scene::origins[d], 65);
@@ -183,12 +174,10 @@ inline void draw(uint16_t *pixels, Face face, bool dots, const crew::Plan *plan,
     out.circle(160, y, 4, dots ? GREEN : DARK);
     if (dots) out.circle(160, y, 3, WHITE);
   }
-  out.dx = 0;
   out.rect(0, 225, W, 2, STEEL);
   for (int x = 0; x < W; x += 16)
     for (int k = 0; k < 4; ++k) out.rect(x + 3 - k, 228 + k, 8, 1, 0x62e5);
   if (!plan) return;
-  out.dx = shift;
   crew::Pose actors[28];
   for (int i = 0; i < plan->count; ++i) actors[i] = crew::pose(*plan, i, t);
   for (int i = 0; i < plan->count; ++i) ladder(out, plan->jobs[i], actors[i]);

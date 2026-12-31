@@ -5,8 +5,7 @@ icon: clock-outline
 maintainer: pcupit/bonx
 license: MIT
 stage: beta
-topics:
-- time
+topics: [fun]
 boards: [guition]
 
 savers:
