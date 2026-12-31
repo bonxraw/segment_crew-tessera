@@ -1,10 +1,10 @@
 id: segment_crew
-version: 0.2.0
+version: 0.4.0
 api: "0.33"
 icon: clock-outline
 maintainer: pcupit/bonx
 license: MIT
-stage: beta
+stage: stable
 topics: [fun]
 boards: [guition]
 
@@ -14,3 +14,11 @@ savers:
     step: own
     when: always
     memory: 1800
+    options:
+      - id: figures
+        kind: choice
+        label: figures
+        default: builders
+        choices:
+          - {value: builders, label: figures_builders}
+          - {value: heroes, label: figures_heroes}

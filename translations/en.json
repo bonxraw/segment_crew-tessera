@@ -1,9 +1,14 @@
 {
-  "_meta": { "name": "English" },
+  "_meta": {
+    "name": "English"
+  },
   "screen": {},
   "app": {
     "name": "SegmentCrew",
     "summary": "A clock screensaver where tiny workers rebuild the digits every minute.",
-    "saver_name": "SegmentCrew"
+    "saver_name": "SegmentCrew",
+    "figures": "Characters",
+    "figures_builders": "Construction workers",
+    "figures_heroes": "Frog, robot, mole, yeti"
   }
 }

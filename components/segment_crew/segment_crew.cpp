@@ -28,6 +28,8 @@ class CrewSaver final : public tessera::Saver {
       height_ = context.height;
       width_ = height_ * W / H;
     }
+    // Auswahl aus den Einstellungen des Bildschirmschoners
+    heroes_ = context.options["figures"] == "heroes";
     canvas_ = alloc_.allocate(W * H);
     scaled_ = alloc_.allocate(size_t(width_) * height_);
     if (!canvas_ || !scaled_) {
@@ -66,7 +68,7 @@ class CrewSaver final : public tessera::Saver {
       if (drawn_ != 0 || first_) {
         first_ = false;
         drawn_ = 0;
-        draw(canvas_, scene::format(0, 0), true, nullptr, 0, "--:--:--", "--.--.----");
+        draw(canvas_, scene::format(0, 0), true, nullptr, 0, "--:--:--", "--.--.----", heroes_);
         scale();
         return true;
       }
@@ -104,7 +106,7 @@ class CrewSaver final : public tessera::Saver {
     snprintf(date, sizeof(date), "%02d.%02d.%04d", t.day, t.month, t.year);
     const int at = approaching ? phase - normal : phase + crew::boundary;
     draw(canvas_, active ? plan_.stationary(at) : face_at(minute), epoch % 2 == 0, active ? &plan_ : nullptr, at, clock,
-         date);
+         date, heroes_);
     scale();
     return true;
   }
@@ -131,6 +133,7 @@ class CrewSaver final : public tessera::Saver {
   lv_obj_t *image_ = nullptr;
   crew::Plan plan_{};
   bool first_ = true;
+  bool heroes_ = false;
   uint32_t second_ = 0, mark_ = 0, drawn_ = 0, last_ = 0, prepared_ = 0, deadline_ = 0;
 };
 

@@ -1,9 +1,14 @@
 {
-  "_meta": { "name": "Deutsch" },
+  "_meta": {
+    "name": "Deutsch"
+  },
   "screen": {},
   "app": {
     "name": "SegmentCrew",
     "summary": "Uhr als Bildschirmschoner: Kleine Arbeiter bauen jede Minute die Ziffern um.",
-    "saver_name": "SegmentCrew"
+    "saver_name": "SegmentCrew",
+    "figures": "Figuren",
+    "figures_builders": "Bauarbeiter",
+    "figures_heroes": "Frosch, Roboter, Maulwurf, Yeti"
   }
 }
